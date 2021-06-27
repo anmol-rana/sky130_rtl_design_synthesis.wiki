@@ -16,8 +16,5 @@ Introduction to Verilog RTL Design and Synthesis.
 
 **Synthesizer: -** Checks the design and translate the RTL design into the netlist. Netlist is the representation of design in the from of standard cells like gates, flops and muxes.  
 
-![](file:///C:/Users/anmol/Desktop/iver_gtk.PNG)
-
-
-
+file:///C:/Users/anmol/Desktop/iver_gtk.PNG
 
